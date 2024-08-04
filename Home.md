@@ -32,7 +32,7 @@ In non theoretical mode, with solver:
 - the usage of machine 2 is roughly 100% because it is computed by (real production) / (production estimated by the solver)
 
 # Solver
-- Sometimes it may not be possible to compute the production with the solver. In this case, all production values are set to 0.
+- Sometimes it may not be possible to compute the production with the solver. In this case, all production values are set to 0. The most common reason is that some intermediate products are added or removed from the selection. In this case:
 - You can remove the constraint (produced=consumed) by doing Control Click on the production in the main panel.
 Control click again restore the constraint
 
